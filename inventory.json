@@ -1,10 +1,22 @@
 {
   "dealership": "River Valley Ford",
-  "generated_at": "2026-10-26T09:45:00",
-  "vehicle_count": 219,
+  "generated_at": "2026-11-17T10:36:06",
+  "vehicle_count": 221,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FT8W4DT8TED66082",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/cc55dc1ee6ac.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW4L80TFC15865",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/c706a4df17b0.html",
+      "condition": "new"
+    },
     {
       "name": "2018 Ford Escape SEL",
       "vin": "1FMCU0HD5JUC97653",
@@ -1383,6 +1395,15 @@
       "condition": "new"
     },
     {
+      "name": "2026 Ford F-150 Tremor",
+      "vin": "1FTFW4L80TFC15865",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/f17b6f638992.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new"
+    },
+    {
       "name": "2026 Ford F-150 XLT",
       "vin": "1FTFW3L57TKF45445",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/783e30436388.html",
@@ -1413,6 +1434,15 @@
       "name": "2026 Ford F-150 XLT",
       "vin": "1FTFW3L83TKF24845",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/ac94f1903f1d.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Ford F-150 XLT",
+      "vin": "1FTFW3L85TKF75828",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/ffe3461b5a48.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
@@ -1609,15 +1639,6 @@
     },
     {
       "name": "2026 Ford Mustang Mach-E Premium",
-      "vin": "3FMTK3SU6TMA18363",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/cc55dc1ee6ac.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium",
       "vin": "3FMTK3SU4TMA18393",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/ad75d6df7762.html",
       "year": 2026,
@@ -1629,15 +1650,6 @@
       "name": "2026 Ford Mustang Mach-E Select",
       "vin": "3FMTK1SU7TMA19994",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/5479eb5244c5.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Mustang Mach-E Premium",
-      "vin": "3FMTK3SU8TMA20485",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/c706a4df17b0.html",
       "year": 2026,
       "make": "Ford",
       "model": "Mustang Mach-E",
