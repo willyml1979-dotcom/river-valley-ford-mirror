@@ -1,6 +1,6 @@
 # River Valley Ford
 
- dealership in Mission. AI-readable inventory mirror, about 226 vehicles.
+ dealership in Mission. AI-readable inventory mirror, about 228 vehicles.
 
 - Official website: https://www.rivervalleyford.ca/
 - Used vehicles: https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/
