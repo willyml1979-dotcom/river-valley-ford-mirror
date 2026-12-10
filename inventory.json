@@ -1,7 +1,7 @@
 {
   "dealership": "River Valley Ford",
-  "generated_at": "2026-12-09T18:44:17",
-  "vehicle_count": 232,
+  "generated_at": "2026-12-09T20:47:41",
+  "vehicle_count": 236,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -32,6 +32,12 @@
     {
       "name": "Used Inventoryat River Valley Ford in Mission",
       "vin": "1FTEW1E83NFC35540",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/1ab4c73df2fc.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FTEW1E83NFC35540",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/639b53b0c6b4.html",
       "condition": "used"
     },
@@ -57,6 +63,24 @@
       "name": "Used Inventoryat River Valley Ford in Mission",
       "vin": "1FTFW7LD5SFA57603",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/da1b2181650b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FMEE5DP0PLB03080",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/c88982cf5f22.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FTEW1E83NFC35540",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/002ce3018f7b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FTEW1E83NFC35540",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/2ebe91b8636b.html",
       "condition": "used"
     },
     {
@@ -120,6 +144,15 @@
       "condition": "new"
     },
     {
+      "name": "2018 Ford Escape SE",
+      "vin": "1FMCU9GD8JUD24558",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/30d8766aeb13.html",
+      "year": 2018,
+      "make": "Ford",
+      "model": "Escape",
+      "condition": "used"
+    },
+    {
       "name": "2018 Ford F-150 Platinum",
       "vin": "1FTEW1EG8JFD21315",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/2d7d681e71cb.html",
@@ -132,6 +165,15 @@
       "name": "2018 Ford F-150 XLT",
       "vin": "1FTEW1E51JFD40237",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/39d6334856e5.html",
+      "year": 2018,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used"
+    },
+    {
+      "name": "2018 Ford F-150 Lariat",
+      "vin": "1FTEW1EG6JKF24839",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/28b44b2e4d74.html",
       "year": 2018,
       "make": "Ford",
       "model": "F-150",
@@ -246,15 +288,6 @@
       "condition": "used"
     },
     {
-      "name": "2022 Ford Escape Titanium",
-      "vin": "1FMCU9J94NUB31611",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/1ab4c73df2fc.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used"
-    },
-    {
       "name": "2022 Ford F-150 Tremor",
       "vin": "1FTEW1E83NFC35540",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/271e96bdcbf8.html",
@@ -279,15 +312,6 @@
       "year": 2022,
       "make": "Ram",
       "model": "1500",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Subaru Outback Limited XT",
-      "vin": "4S4BTHND4N3190204",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/c88982cf5f22.html",
-      "year": 2022,
-      "make": "Subaru",
-      "model": "Outback",
       "condition": "used"
     },
     {
@@ -318,12 +342,21 @@
       "condition": "used"
     },
     {
-      "name": "2023 Toyota Camry SE",
-      "vin": "4T1G11AK6PU814119",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/002ce3018f7b.html",
+      "name": "2023 Hyundai Venue Preferred",
+      "vin": "KMHRC8A35PU236390",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/f16a223d5719.html",
       "year": 2023,
-      "make": "Toyota",
-      "model": "Camry",
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Jeep Grand Cherokee Overland",
+      "vin": "1C4RJHDT4P8723093",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/1e571e667a84.html",
+      "year": 2023,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
       "condition": "used"
     },
     {
@@ -396,15 +429,6 @@
       "year": 2024,
       "make": "Toyota",
       "model": "Tundra Hybrid",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Toyota Tundra SR",
-      "vin": "5TFLA5DBXRX233598",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/2ebe91b8636b.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Tundra",
       "condition": "used"
     },
     {
