@@ -1,7 +1,7 @@
 {
   "dealership": "River Valley Ford",
-  "generated_at": "2026-11-18T12:41:10",
-  "vehicle_count": 228,
+  "generated_at": "2026-12-09T18:44:17",
+  "vehicle_count": 232,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -67,6 +67,36 @@
     },
     {
       "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD9TFB47715",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/e97ad03c104b.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD9TFB47715",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/9b4b0c0bff7a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD9TFB47715",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/aefad9dbd313.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD9TFB47715",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/e6c17195d3a7.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD9TFB47715",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/90d1b9a65e43.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
       "vin": "1FT8W4DT8TED66082",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/cc55dc1ee6ac.html",
       "condition": "new"
@@ -81,6 +111,12 @@
       "name": "New Ford Inventoryat River Valley Ford in Mission",
       "vin": "1FTFW4L80TFC15865",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/d6cae108f665.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD2TFB89157",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/e0d1086b4faa.html",
       "condition": "new"
     },
     {
@@ -315,15 +351,6 @@
       "year": 2024,
       "make": "Ford",
       "model": "Escape",
-      "condition": "new"
-    },
-    {
-      "name": "2024 Ford Transit PASS SLIDE 148",
-      "vin": "1FTBW9C89RKB76009",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/e0d1086b4faa.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Transit",
       "condition": "new"
     },
     {
@@ -1002,15 +1029,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford F-150 Platinum",
-      "vin": "1FTFW7LD1TFB67470",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/9b4b0c0bff7a.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford F-150 XLT",
       "vin": "1FTFW3L85TKE64955",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/adf7b95b8508.html",
@@ -1182,15 +1200,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford F-150 King Ranch",
-      "vin": "1FTFW6LD0TFB95030",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/aefad9dbd313.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford F-150 Lariat",
       "vin": "1FTFW5LD5TFB94594",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/58cc6b2a5e23.html",
@@ -1254,15 +1263,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford F-150 XL",
-      "vin": "1FTFW1L88TKF09729",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/e6c17195d3a7.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford F-150 Lariat",
       "vin": "1FTFW5L55TFB83930",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/52f094a8cddf.html",
@@ -1311,15 +1311,6 @@
       "name": "2026 Ford F-150 Tremor",
       "vin": "1FTFW4L82TFC35552",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/45d3a7c87644.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford F-150 Tremor",
-      "vin": "1FTFW4L83TFC36046",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/90d1b9a65e43.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
@@ -1866,6 +1857,33 @@
       "condition": "new"
     },
     {
+      "name": "2026 Ford Mustang Mach-E Premium",
+      "vin": "3FMTK3SU8TMA34998",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/5f5ee5b58cef.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Ford Mustang Mach-E Select",
+      "vin": "3FMTK1S51TMA33673",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/7dc1e5549b3c.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Ford Mustang Mach-E Premium",
+      "vin": "3FMTK3SU6TMA35034",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/663c7fb562f5.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new"
+    },
+    {
       "name": "2026 Ford Mustang EcoBoost",
       "vin": "1FA6P8TH0T5121291",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/17646d478853.html",
@@ -1956,15 +1974,6 @@
       "condition": "new"
     },
     {
-      "name": "2027 Ford Explorer ST",
-      "vin": "1FMWK8GCXVGA07003",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/e97ad03c104b.html",
-      "year": 2027,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new"
-    },
-    {
       "name": "2027 Ford Explorer Tremor",
       "vin": "1FMUK8JH2VGA06326",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/f85762a0d3ac.html",
@@ -2013,6 +2022,15 @@
       "name": "2027 Ford Transit Long 148 EL",
       "vin": "1FTBW3UG3VKA40648",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/b88e9195434d.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "Transit",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Ford Transit Long 148",
+      "vin": "1FTBR2C8XVKA61525",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/125e7a0700b5.html",
       "year": 2027,
       "make": "Ford",
       "model": "Transit",
