@@ -1,7 +1,7 @@
 {
   "dealership": "River Valley Ford",
-  "generated_at": "2026-12-10T21:34:51",
-  "vehicle_count": 238,
+  "generated_at": "2026-12-10T21:58:55",
+  "vehicle_count": 239,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,7 +13,7 @@
     },
     {
       "name": "Used Inventoryat River Valley Ford in Mission",
-      "vin": "1FTEW1E83NFC35540",
+      "vin": "1FMEE5DP0PLB03080",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/600bd8eb86da.html",
       "condition": "used"
     },
@@ -49,8 +49,32 @@
     },
     {
       "name": "Used Inventoryat River Valley Ford in Mission",
-      "vin": "1FTFW7LD5SFA57603",
+      "vin": "1FMEE5DP0PLB03080",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/6e9bd95dd6ed.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FTEW1E83NFC35540",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/226da7359813.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FMEE5DP0PLB03080",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/3473c8fde718.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FMEE5DP0PLB03080",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/cb09268b0097.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FMEE5DP0PLB03080",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/0c92b319f5e3.html",
       "condition": "used"
     },
     {
@@ -61,8 +85,14 @@
     },
     {
       "name": "Used Inventoryat River Valley Ford in Mission",
-      "vin": "1FTFW7LD5SFA57603",
+      "vin": "1FMEE5DP0PLB03080",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/da1b2181650b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat River Valley Ford in Mission",
+      "vin": "1FTEW1E83NFC35540",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/23c6d0eb3c29.html",
       "condition": "used"
     },
     {
@@ -198,15 +228,6 @@
       "condition": "used"
     },
     {
-      "name": "2020 Ford Transit Connect XLT",
-      "vin": "NM0LS7T26L1476827",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/0c92b319f5e3.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Transit Connect",
-      "condition": "used"
-    },
-    {
       "name": "2021 Ford Bronco Sport Outer Banks",
       "vin": "3FMCR9C64MRA13651",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/23056c16059c.html",
@@ -315,12 +336,12 @@
       "condition": "used"
     },
     {
-      "name": "2022 Ford F-450SD Lariat",
-      "vin": "1FT8W4DTXNEE28603",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/226da7359813.html",
+      "name": "2022 Honda Civic Sport",
+      "vin": "2HGFE2F56NH103003",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/c1df2c0aa6da.html",
       "year": 2022,
-      "make": "Ford",
-      "model": "F-450SD Lariat",
+      "make": "Honda",
+      "model": "Civic",
       "condition": "used"
     },
     {
@@ -351,15 +372,6 @@
       "condition": "used"
     },
     {
-      "name": "2023 Ford F-150 XLT",
-      "vin": "1FTFW1E89PFB10985",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/6e9bd95dd6ed.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used"
-    },
-    {
       "name": "2023 Hyundai Venue Preferred",
       "vin": "KMHRC8A35PU236390",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/f16a223d5719.html",
@@ -375,15 +387,6 @@
       "year": 2023,
       "make": "Jeep",
       "model": "Grand Cherokee",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Ford Ranger Lariat",
-      "vin": "1FTER4KH3RLE01687",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/cb09268b0097.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Ranger",
       "condition": "used"
     },
     {
@@ -426,15 +429,6 @@
       "name": "2024 Mitsubishi Outlander ES",
       "vin": "JA4J4UA83RZ627377",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/c92876ba1596.html",
-      "year": 2024,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Mitsubishi Outlander GT",
-      "vin": "JA4J4WA8XRZ630160",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/23c6d0eb3c29.html",
       "year": 2024,
       "make": "Mitsubishi",
       "model": "Outlander",
