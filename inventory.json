@@ -1,7 +1,7 @@
 {
   "dealership": "River Valley Ford",
-  "generated_at": "2026-12-09T20:47:41",
-  "vehicle_count": 236,
+  "generated_at": "2026-12-10T21:34:51",
+  "vehicle_count": 238,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -88,6 +88,24 @@
       "vin": "1FTEW1E83NFC35540",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/used/819948cb8800.html",
       "condition": "used"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD2TFB89157",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/ea7ce0066e39.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD2TFB89157",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/8b651b999c01.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Ford Inventoryat River Valley Ford in Mission",
+      "vin": "1FTFW5LD2TFB89157",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/0a1c7ba2a7fb.html",
+      "condition": "new"
     },
     {
       "name": "New Ford Inventoryat River Valley Ford in Mission",
@@ -513,15 +531,6 @@
       "condition": "used"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9BN7TRE09578",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/ea7ce0066e39.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford Bronco Sport Outer Banks",
       "vin": "3FMCR9CN1TRE03824",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/d64321ee5e7a.html",
@@ -594,15 +603,6 @@
       "condition": "new"
     },
     {
-      "name": "2026 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9BN8TRF14212",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/8b651b999c01.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
       "name": "2026 Ford Bronco Sport Outer Banks",
       "vin": "3FMCR9CN7TRF12045",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/fe93e757631b.html",
@@ -624,15 +624,6 @@
       "name": "2026 Ford Bronco Sport Badlands",
       "vin": "3FMCR9DA2TRF13213",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/cdfc491d3ca7.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Ford Bronco Sport Big Bend",
-      "vin": "3FMCR9BN4TRF14336",
-      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/0a1c7ba2a7fb.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
@@ -1899,9 +1890,27 @@
       "condition": "new"
     },
     {
+      "name": "2026 Ford Mustang Mach-E Select",
+      "vin": "3FMTK1S52TMA33763",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/2d350510ac3b.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new"
+    },
+    {
       "name": "2026 Ford Mustang Mach-E Premium",
       "vin": "3FMTK3SU6TMA35034",
       "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/663c7fb562f5.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "condition": "new"
+    },
+    {
+      "name": "2026 Ford Mustang Mach-E Select",
+      "vin": "3FMTK1S51TMA33916",
+      "url": "https://willyml1979-dotcom.github.io/river-valley-ford-mirror/new/ba1f9ea89efa.html",
       "year": 2026,
       "make": "Ford",
       "model": "Mustang Mach-E",
